@@ -26,5 +26,5 @@ def main() -> None:
     print(sum(amicable_numbers))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

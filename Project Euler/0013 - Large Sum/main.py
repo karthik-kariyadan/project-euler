@@ -5,5 +5,5 @@ def main() -> None:
     print(str(sum(nums))[:10])
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

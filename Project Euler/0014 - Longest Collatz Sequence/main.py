@@ -23,5 +23,5 @@ def main() -> None:
     print(list(lengths.keys())[list(lengths.values()).index(max(lengths.values()))])
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

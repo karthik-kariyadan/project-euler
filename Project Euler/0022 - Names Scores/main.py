@@ -13,5 +13,5 @@ def main() -> None:
     print(sum(get_name_score(name, i + 1) for i, name in enumerate(names)))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()

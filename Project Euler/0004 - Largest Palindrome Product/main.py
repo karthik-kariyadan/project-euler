@@ -19,5 +19,5 @@ def main() -> None:
     print(max(palindromic_products.values()))
 
 
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
