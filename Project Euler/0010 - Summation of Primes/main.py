@@ -1,8 +1,10 @@
-from math import floor, sqrt
+from math import isqrt
+
+MAX_NUM = 2_000_000
 
 
 def is_prime(num: int) -> bool:
-    for i in range(2, floor(sqrt(num)) + 1):
+    for i in range(2, isqrt(num) + 1):
         if num % i == 0:
             return False
 
@@ -10,21 +12,7 @@ def is_prime(num: int) -> bool:
 
 
 def main() -> None:
-    total = 0
-    num = 2
-
-    while True:
-        if num < 2_000_000:
-            total += num
-        else:
-            break
-
-        num += 1
-
-        while not is_prime(num):
-            num += 1
-
-    print(total)
+    print(sum(num for num in range(2, MAX_NUM) if is_prime(num)))
 
 
 if __name__ == "__main__":

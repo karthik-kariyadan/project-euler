@@ -1,8 +1,10 @@
-from math import floor, sqrt
+from math import isqrt
+
+PRIME_INDEX = 10_001
 
 
 def is_prime(num: int) -> bool:
-    for i in range(2, floor(sqrt(num)) + 1):
+    for i in range(2, isqrt(num) + 1):
         if num % i == 0:
             return False
 
@@ -17,7 +19,7 @@ def main() -> None:
         if is_prime(num):
             prime += 1
 
-        if prime == 10_001:
+        if prime == PRIME_INDEX:
             print(num)
             break
 

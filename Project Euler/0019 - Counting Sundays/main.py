@@ -1,4 +1,4 @@
-from datetime import datetime, timedelta
+from datetime import datetime
 
 START_DATE = datetime(1901, 1, 1)
 END_DATE = datetime(2000, 12, 31)

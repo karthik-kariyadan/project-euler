@@ -1,5 +1,7 @@
 from functools import cache
 
+MAX_NUM = 4_000_000
+
 
 @cache
 def fibonacci(num: int) -> int:
@@ -16,7 +18,7 @@ def main() -> None:
     while True:
         num = fibonacci(term)
 
-        if num < 4_000_000:
+        if num < MAX_NUM:
             if num % 2 == 0:
                 total += num
 

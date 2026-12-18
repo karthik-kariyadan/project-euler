@@ -1,26 +1,31 @@
-def find_collatz_length(num: int) -> int:
-    length = 1
+from functools import cache
 
-    while True:
-        if num == 1:
-            return length
+MAX_NUM = 1_000_000
 
-        if num % 2 == 0:
-            num /= 2
-        else:
-            num *= 3
-            num += 1
 
-        length += 1
+@cache
+def find_collatz_length(num: int, length: int = 1) -> int:
+    if num in [1, 2, 4]:
+        return length
+
+    if num % 2 == 0:
+        return find_collatz_length(num // 2, length + 1)
+    else:
+        return find_collatz_length(3 * num + 1, length + 1)
 
 
 def main() -> None:
-    lengths: dict[int, int] = {}
+    max_starting_num = 1
+    max_length = find_collatz_length(max_starting_num)
 
-    for i in range(1, 1_000_001):
-        lengths[i] = find_collatz_length(i)
+    for num in range(1, MAX_NUM):
+        length = find_collatz_length(num)
 
-    print(list(lengths.keys())[list(lengths.values()).index(max(lengths.values()))])
+        if length > max_length:
+            max_length = length
+            max_starting_num = num
+
+    print(max_starting_num)
 
 
 if __name__ == "__main__":

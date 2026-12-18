@@ -1,11 +1,7 @@
+MAX_NUM = 1_000
+
 def main() -> None:
-    total = 0
-
-    for i in range(1000):
-        if (i % 3 == 0) or (i % 5 == 0):
-            total += i
-
-    print(total)
+    print(sum(num for num in range(MAX_NUM) if num % 3 == 0 or num % 5 == 0))
 
 
 if __name__ == "__main__":

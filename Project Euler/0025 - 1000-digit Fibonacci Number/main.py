@@ -1,5 +1,7 @@
 from functools import cache
 
+MIN_DIGITS = 1_000
+
 
 @cache
 def fibonacci(num: int) -> int:
@@ -13,8 +15,7 @@ def main() -> None:
     num = 1
 
     while True:
-
-        if len(str(fibonacci(num))) >= 1_000:
+        if len(str(fibonacci(num))) >= MIN_DIGITS:
             print(num)
             break
 

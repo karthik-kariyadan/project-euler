@@ -1,13 +1,10 @@
-def factorial(num: int) -> int:
-    if num <= 1:
-        return 1
+from math import factorial
 
-    return num * factorial(num - 1)
+FACTORIAL = 100
 
 
 def main() -> None:
-    digits = [int(digit) for digit in str(factorial(100))]
-    print(sum(digits))
+    print(sum(int(digit) for digit in str(factorial(FACTORIAL))))
 
 
 if __name__ == "__main__":

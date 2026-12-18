@@ -1,20 +1,9 @@
-def is_divisible(num: int) -> bool:
-    for i in range(1, 21):
-        if num % i != 0:
-            return False
+from math import lcm
 
-    return True
-
+MAX_NUM = 20
 
 def main() -> None:
-    num = 1
-
-    while True:
-        if is_divisible(num):
-            print(num)
-            break
-        else:
-            num += 1
+    print(lcm(*range(1, MAX_NUM + 1)))
 
 
 if __name__ == "__main__":
