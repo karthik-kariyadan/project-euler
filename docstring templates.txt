@@ -1,0 +1,34 @@
+main.py:
+
+"""
+Project Euler Problem [NUMBER]: [PROBLEM TITLE]
+
+Problem Description:
+[Brief description of the problem and what needs to be calculated.]
+
+Approach:
+[Explain the general approach taken to solve the problem.
+Mention the key algorithms, techniques or mathematical concepts used.]
+
+Time Complexity:
+[Big-O time complexity] - [Brief explanation of what determines it.]
+
+Space Complexity:
+[Big-O space complexity] - [Brief explanation of additional memory used.]
+"""
+
+refined.py:
+
+"""
+Project Euler Problem [NUMBER]: [PROBLEM TITLE]
+
+Refined Approach:
+[Explain the changes made compared to the original solution.
+Describe the improved algorithm, techniques or mathematical insights.]
+
+Time Complexity:
+[Big-O time complexity] - [Brief explanation of what determines it.]
+
+Space Complexity:
+[Big-O space complexity] - [Brief explanation of additional memory used.]
+"""
