@@ -16,4 +16,4 @@ Both implementations are written by me. My research is used to understand altern
 
 I will continue adding solutions as I work through the Project Euler problem set.
 
-[View Project Euler](https://projecteuler.net/)
+[View Project Euler Archives](https://projecteuler.net/archives)
